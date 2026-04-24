@@ -161,19 +161,6 @@ The summary includes values such as:
 - Some Facebook files may have the wrong extension. The script checks common file signatures and fixes obvious output extensions such as PNG files named `.jpg`.
 - `-ResumeFromOutputRoot` assumes the output folder only contains files from a previous run with the same script options and archive.
 
-## Privacy Warning
-
-Facebook archives can contain private messages, names, metadata, and photos. Before publishing this project to GitHub, include only the script, README, and license. Do not commit your extracted archive, `exif_output`, or generated JSON reports.
-
-A minimal `.gitignore` for this project would be:
-
-```gitignore
-exif_output/
-facebook-archive-restore-report-*.json
-exiftool_files/
-*.zip
-```
-
 ## License
 
 MIT License. See [LICENSE](LICENSE).
